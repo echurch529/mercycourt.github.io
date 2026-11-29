@@ -1,0 +1,144 @@
+---
+layout: false
+templateEngineOverride: njk
+permalink: food-pantry.html
+title: Free Food Pantry in Baltimore | RCCG Mercy Court
+seo_title: "Free Food Pantry in Baltimore | RCCG Mercy Court"
+seo_description: "Free food pantry in Baltimore: every Thursday, 1:00–5:00 PM at 529 Walker Ave (Govans area). Fresh groceries, no appointment needed — all are welcome."
+og_image: /assets/images/2026/community-outreach/food-distribution-02.jpg
+---
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ seo_title }}</title>
+    <meta name="description" content="{{ seo_description }}">
+    <link rel="canonical" href="https://mercycourt.org/food-pantry">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RCCG Mercy Court">
+    <meta property="og:title" content="{{ seo_title }}">
+    <meta property="og:description" content="{{ seo_description }}">
+    <meta property="og:url" content="https://mercycourt.org/food-pantry">
+    {%- set _og_image = "/assets/images/2026/community-outreach/food-distribution-02.jpg" -%}
+    {%- set _og_alt = "Mercy Court volunteers distributing groceries at the Baltimore food pantry" -%}
+    {%- include "og-meta.njk" -%}
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ seo_title }}">
+    <meta name="twitter:description" content="{{ seo_description }}">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-red': '#D95A2B',
+                        'brand-dark': '#0A0A0A',
+                        'brand-footer': '#1a1a1a',
+                    },
+                    fontFamily: {
+                        'anton': ['Anton', 'sans-serif'],
+                        'lato': ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JWGVNRLKJL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-JWGVNRLKJL');
+    </script>
+    <script src="/assets/js/analytics.js" defer></script>
+    <!-- Meta Pixel Code -->
+    <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1027268596866855'); fbq('track', 'PageView');</script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1027268596866855&ev=PageView&noscript=1" alt=""/></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body class="font-lato bg-white text-gray-900">
+
+    {%- include "nav.njk" -%}
+
+<main id="main-content">
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden flex items-center justify-center text-white text-center" style="height: 55vh; min-height: 340px; background-image: url('/assets/images/2026/community-outreach/food-distribution-02.jpg'); background-size: cover; background-position: center; padding-top: 72px;">
+        <div class="absolute inset-0 bg-black/55"></div>
+        <div class="relative z-10 px-6">
+            <p class="text-brand-red text-xs font-bold uppercase tracking-widest mb-4">RCCG Mercy Court &bull; Baltimore</p>
+            <h1 class="font-anton text-5xl md:text-8xl uppercase leading-none mb-5" style="letter-spacing: 0.04em;">Free Food Pantry</h1>
+            <p class="text-lg md:text-xl text-gray-100">Every Thursday &bull; 1:00 PM &ndash; 5:00 PM &bull; No appointment needed</p>
+        </div>
+    </section>
+
+    <!-- Key facts -->
+    <section class="bg-brand-dark text-white py-12 px-6">
+        <div class="container mx-auto max-w-4xl grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <p class="text-brand-red text-xs font-bold uppercase tracking-widest mb-2">When</p>
+                <p class="text-lg font-bold">Every Thursday</p>
+                <p class="text-gray-300">1:00 PM &ndash; 5:00 PM</p>
+            </div>
+            <div>
+                <p class="text-brand-red text-xs font-bold uppercase tracking-widest mb-2">Where</p>
+                <p class="text-lg font-bold">529 Walker Avenue</p>
+                <p class="text-gray-300">Baltimore, MD 21212 (Govans)</p>
+            </div>
+            <div>
+                <p class="text-brand-red text-xs font-bold uppercase tracking-widest mb-2">Who</p>
+                <p class="text-lg font-bold">Everyone is welcome</p>
+                <p class="text-gray-300">No appointment needed</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the pantry -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-2xl">
+            <h2 class="font-anton text-4xl uppercase mb-6 text-center">Groceries, Given with Dignity</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">Mercy Court's food pantry serves the Govans community and surrounding Baltimore neighborhoods every week. We distribute fresh and non-perishable groceries &mdash; sourced in partnership with the Maryland Food Bank &mdash; to any household that needs them.</p>
+            <p class="text-gray-600 text-lg leading-relaxed mb-6">There is no paperwork wall and no appointment to make. Come as you are on any Thursday between 1:00 PM and 5:00 PM, and our volunteers will take care of you. Since June 2022 we have served 60+ households a year and distributed more than 8,500 pounds of groceries.</p>
+            <p class="text-gray-600 text-lg leading-relaxed">The pantry is run by RCCG Mercy Court, a church in north Baltimore &mdash; but you don't need to attend our church, or any church, to receive food. Whoever you are, you are welcome here.</p>
+        </div>
+    </section>
+
+    <!-- Directions / CTA -->
+    <section class="bg-gray-50 py-16 px-6">
+        <div class="container mx-auto max-w-2xl text-center">
+            <h2 class="font-anton text-3xl uppercase mb-4">Finding Us</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-8">We're at <strong>529 Walker Avenue, Baltimore, MD 21212</strong>, in the Govans area of north Baltimore &mdash; with free parking on site.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://www.google.com/maps/search/?api=1&query=RCCG+Mercy+Court+529+Walker+Avenue+Baltimore+MD+21212" target="_blank" rel="noopener noreferrer" class="inline-block bg-brand-red text-white text-sm font-bold uppercase tracking-wide px-10 py-4 rounded-full hover:bg-[#C04E25] transition">Get Directions</a>
+                <a href="/community-impact" class="inline-block border-2 border-brand-dark text-brand-dark text-sm font-bold uppercase tracking-wide px-10 py-4 rounded-full hover:bg-brand-dark hover:text-white transition">Our Community Impact</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer / support -->
+    <section class="py-16 px-6">
+        <div class="container mx-auto max-w-2xl text-center">
+            <h2 class="font-anton text-3xl uppercase mb-4">Want to Help?</h2>
+            <p class="text-gray-600 text-lg leading-relaxed mb-8">Our volunteers pick up, sort and distribute groceries every week. If you'd like to give your time or support the pantry, we'd love to hear from you.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/contact" class="inline-block bg-brand-dark text-white text-sm font-bold uppercase tracking-wide px-10 py-4 rounded-full hover:bg-black transition">Volunteer With Us</a>
+                <a href="/give" class="inline-block border-2 border-brand-red text-brand-red text-sm font-bold uppercase tracking-wide px-10 py-4 rounded-full hover:bg-brand-red hover:text-white transition">Support the Pantry</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+    {%- include "footer.njk" -%}
+
+</body>
+</html>
